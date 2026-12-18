@@ -1,0 +1,14 @@
+{
+  "name": "trail-running-malaga-web",
+  "version": "0.27.0",
+  "private": true,
+  "type": "module",
+  "description": "Portal del Club Trail Running Málaga: socios, carreras y 12 cimas 2027",
+  "scripts": {
+    "start": "NODE_USE_SYSTEM_CA=1 node --env-file=.env server.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
